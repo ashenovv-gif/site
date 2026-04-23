@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #ffffff;
+}
+
+.container {
+  width: 700px;
+  margin: auto;
+  padding: 50px 0;
+}
+
+.hero {
+  background: #a5a5a5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 3px;
+}
+
+.hero .sub {
+  margin-top: 30px;
+  font-size: 25px;
+}
+
+.hero-center img {
+  width: 120px;
+}
+
+.hero-right h2 {
+  font-size: 90px;
+  text-align: right;
+}
+
+.works {
+  background: #a7a7a7;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.works h3 {
+  margin-bottom: 45px;
+  font-size: 50px;
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.works-grid img {
+  width: 100%;
+}
+
+.about {
+  background: #ccc6c6;
+  margin-top: 30px;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.about img {
+  width: 150px;
+}
+
+.about-text {
+  background: rgba(131, 19, 19, 0.699);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.about-text h3 {
+  margin-bottom: 10px;
+}
+
+.contact {
+  background: #c5c5c5;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+.contact h3 {
+  margin-bottom: 10px;
+}
+
+.qr img {
+  width: 120px;
+  margin-top: 10px;
+}   
+
+.btn {
+    background: #333;
+    color: transparent;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 40px;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    letter-spacing: 2px;
+    -webkit-text-stroke: 1px #fff;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #555;
+    transform: scale(1.05);
+}
+
+.btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: rgba(255,255,255,0.2);
+    transform: skewX(-25deg);
+}
+
+.btn:hover::after {
+    animation: shine 0.7s forwards;
+}
+
+shine {
+    100% {
+        left: 125%;
+    }
+}
